@@ -2,22 +2,34 @@
     padding: 100px 16px 140px 16px;
     position: relative;
     z-index: 1;
+
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .fingerprint{
     position: absolute;
+
     background-image: url(../img/Element_3.png);
-    background-position: center;
+    background-position: left ;
     background-repeat: no-repeat;
     background-size: contain;
-    z-index: -1;
-    width: 680.74px;
-    height: 491.34px;
-    right: 0;
+
+    width: clamp(420px, 48vw, 680.74px);
+    /* height: 491.34px; */
+    aspect-ratio: 680.74 / 491.34;
+
+    left:  -10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 0;
 }
 
 .your-work > .heading{
     align-items: flex-start;
+    position: relative;
+    z-index: 1;
 }
 
 .your-work  .text-block{

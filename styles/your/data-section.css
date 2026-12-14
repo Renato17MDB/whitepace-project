@@ -1,0 +1,12 @@
+.your-data{
+    padding: 80px 16px;
+    gap: 100px;
+}
+
+.image-container-ilustration{
+    background-image: url(/whitepace-project/img/your\ data\ element.png);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-color: transparent;
+}

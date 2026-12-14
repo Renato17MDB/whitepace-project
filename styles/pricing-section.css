@@ -1,7 +1,6 @@
 .pricing{
     padding: 80px 16px;
     gap: 60px;
-
 }
 
 .pricing > .heading{
@@ -10,6 +9,7 @@
 }
 
 .price-board{
+    position: relative;
     padding: 20px;
     display: flex;
     flex-direction: column;
@@ -21,8 +21,26 @@
     transition: 
         background-color 0.3s ease,
         transform 0.3s ease,
-        box-shadow 0.3s ease;
-        border: 0.3s ease;
+        box-shadow 0.3s ease,
+        border 0.3s ease,
+        border-radius 0.3s ease;
+}
+
+.price-board::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 35px solid var(--color--btn);
+    border-right: 35px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.price-board:hover::before{
+    border-top-width: 55px;
+    border-right-width: 55px;
 }
 
 .price-board  .text-block{
@@ -68,7 +86,11 @@
     padding: 16px 40px;
     border: 1px solid #FFE492;
     border-radius: 8px;
-    transition: background 0.4s ease;
+    transition: 
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
 }
 
 /*CARROSSEL*/
@@ -78,16 +100,34 @@
 }
 
 /*TRANSIÇÃO*/
+
+
 .price-board:hover{
     background: var(--bg--primary);
     transform: scale(1.04) translateZ(30px);
     box-shadow: 0 12px 30px rgba(0,0,0,0.12);
     border-color: transparent;
+    color: var(--title--footer);
+    border-radius: 15px;
 }
 
 .price-board:hover .choose-plan-btn{
-    background: var(--bg--primary);
+    background: var(--color--btn);
     border-color: transparent;
+}
+
+.price-board:hover .choose-plan-btn{
+    color: var(--title--footer);
+}
+
+.choose-plan-btn:hover{
+    box-sizing: 0 5px 15px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+.choose-plan-btn:active{
+    transform: scale(0.96);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.12);
 }
 
 

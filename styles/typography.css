@@ -34,7 +34,6 @@ h1{
 }
 
 .price-list h3{
-    color: #FFF;
     font-size: 24px;
     line-height: 36px;
     font-weight: 600;
@@ -44,15 +43,20 @@ h1{
     color: var(--title--footer);
 }
 
+.your-data h2{
+    font-size: 36px;
+    font-weight: 700;
+}
+
 .work-management h2,
 .customise-it-your-needs h2,
-.pricing h2{
+.pricing h2,
+.your-data .text-block h2{
     color: var(--color--text--secondary);
 }
 
 /*LISTAS*/
-.bullet-point li{
-    color: #FEFEFE;
+.bullet-point li{ 
     font-size: 16px;
     font-weight: 400;
     line-height: 20px;
@@ -70,7 +74,8 @@ p{
 
 .work-management p,
 .customise-it-your-needs p,
-.pricing > .heading p{
+.pricing > .heading p,
+.your-data .text-block p{
     color: var(--color--text--secondary);
 }
 
@@ -84,6 +89,20 @@ p{
     font-size: 18px;
     line-height: 30px;
     font-weight: 400;
+    color: var(--title--footer);
+}
+
+.choose-plan-btn{
+    color: var(--color--text--secondary);
+}
+
+.price-board > .text-block,
+.price-board > .text-block p{
+    color: var(--color--text--secondary);
+}
+
+.price-board:hover .text-block,
+.price-board:hover .text-block p{
     color: var(--title--footer);
 }
 
